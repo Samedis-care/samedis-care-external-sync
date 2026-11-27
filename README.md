@@ -94,6 +94,10 @@ dotnet publish -c Release -r win-x64 --self-contained true /p:PublishSingleFile=
 - Tenant settings are loaded via `/api/{version}/user/tenants/{tenant_id}`.
 - If tenant settings cannot be loaded (request failure or unparseable response), the sync stops with an error message. There is deliberately no fallback location mode: guessing `use_extended_device_locations` / `use_profit_centers` would send every inventory down the wrong location/profit-center path.
 
+## Log messages
+
+Every `ERROR` and `WARN` message, with what to check and where to fix it (mostly in the source data), is listed in [docs/log-messages-en.md](docs/log-messages-en.md) (German: [docs/log-messages-de.md](docs/log-messages-de.md)).
+
 ## config.yml Reference
 
 Configuration keys are deserialized in snake_case (YAML) to C# classes.
